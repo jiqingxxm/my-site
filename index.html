@@ -5,126 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Qing Ji 吉庆 | Empirical Industrial Organization</title>
 <meta name="description" content="Qing Ji (吉庆) is an Assistant Professor at the School of Economics and Management, China University of Petroleum (Beijing), researching empirical industrial organization, aviation decarbonization, and environmental regulation."/>
-<meta name="keywords" content="Qing Ji,吉庆,empirical industrial organization,applied microeconomics,applied econometrics,structural estimation,causal inference,aviation carbon emissions,environmental regulation,China University of Petroleum Beijing"/>
+<meta name="keywords" content="Qing Ji,吉庆,empirical industrial organization,applied microeconomics,applied econometrics,structural estimation,causal inference,aviation carbon emissions,environmental regulation,low-altitude economy,China University of Petroleum Beijing"/>
 <meta name="author" content="Qing Ji"/>
 <meta name="robots" content="index, follow"/>
 <meta property="og:title" content="Qing Ji 吉庆 | Empirical Industrial Organization"/>
 <meta property="og:description" content="Qing Ji (吉庆) is an Assistant Professor at the School of Economics and Management, China University of Petroleum (Beijing), researching empirical industrial organization, aviation decarbonization, and environmental regulation."/>
 <meta property="og:type" content="website"/>
 <meta property="og:locale" content="en_US"/>
+<meta property="og:image" content="https://jiqingxxm.github.io/my-site/portrait.jpg"/>
+<meta name="twitter:card" content="summary"/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%233d4d49'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Arial,sans-serif' font-size='26' font-weight='800' letter-spacing='1'%3EQJ%3C/text%3E%3C/svg%3E"/>
 <link rel="stylesheet" href="assets/index.css"/>
-<style>
-  /* 期刊名比原站的状态标签长，补一个间距，避免与左侧编号相撞 */
-  .paper-meta { gap: 16px; }
-  /* PlumX 徽章需要与文字链接垂直居中对齐，避免被 flex 拉伸变形 */
-  .paper-links { align-items: center; }
-  /* PlumX 徽章去掉英文文字标签，只留彩色小图标；并去掉从 .paper-links a 继承来的下划线 */
-  .paper-links .plx-wrapping-print-link { border-bottom: none !important; font-size: 0 !important; display: inline-flex !important; align-items: center !important; }
-  .paper-links .plx-print { width: 56px !important; height: 56px !important; }
-  /* 原站简介只有两段，第三段起需要补段间距，取值与 .bio-teaching 一致 */
-  .bio + .bio { margin-top: 18px; }
-
-  /* 年份筛选按钮，尺寸与配色沿用侧栏 .sidebar-tags 的胶囊标签 */
-  .year-filter {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin: -12px 0 26px;
-  }
-  .year-filter button {
-    background: var(--mist);
-    color: var(--sage);
-    border: 1px solid transparent;
-    border-radius: 999px;
-    padding: 8px 15px;
-    font: inherit;
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: .04em;
-    cursor: pointer;
-    transition: background .18s, color .18s, border-color .18s;
-  }
-  .year-filter button:hover { border-color: var(--line); color: var(--coral); }
-  .year-filter button.is-active { background: var(--coral); color: #fff; border-color: var(--coral); }
-  .year-filter button:focus-visible { outline: 2px solid var(--coral); outline-offset: 2px; }
-  .year-count { opacity: .72; font-weight: 700; }
-  .paper-row[hidden], .education-row[hidden], .teaching-row[hidden] { display: none; }
-
-  /* 侧栏最后一块贴着页面底部太挤，补一段留白 */
-  .profile-sidebar { padding-bottom: 56px; }
-
-  /* 左侧年份与右侧标题行高不同（13/19.5 对 18/27），盒子顶端虽齐但文字基线差 5.5px，下压使基线对齐。 */
-  .education-row time,
-  .teaching-row time { padding-top: 5.5px; }
-  /* News 的日期（13px）与标签（11px 大写）字号不同，按基线对齐会显得标签偏低。
-     两者用相同行高、各占一行盒子，使文字在同一高度上垂直居中。 */
-  .news-row time,
-  .news-row > div > span { display: block; line-height: 20px; }
-
-  /* 论文配图在整行内垂直居中，基础样式为 align-self: start（顶对齐） */
-  .paper-illustration { align-self: center; }
-
-  /* 论文标题与 Grants 标题统一字号，原为 clamp(23px,2.8vw,32px) */
-  .paper-content h3 { font-size: 21px; line-height: 1.32; margin-top: 14px; }
-  /* 首条论文原有的加大标签会盖过 18px 的标题，回归常规尺寸 */
-  .paper-row:first-child .paper-meta strong { padding: 6px 10px; font-size: 13px; box-shadow: none; }
-
-  /* Biography 中三位合作者的主页链接，正文色加下划线 */
-  .bio a {
-    color: inherit;
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 2px;
-    text-decoration-color: rgba(82, 113, 104, .45);
-    transition: color .18s, text-decoration-color .18s;
-  }
-  .bio a:hover { color: var(--coral); text-decoration-color: var(--coral); }
-
-  /* 作者身份标记，用与论文状态标签同族的胶囊，但更小更轻 */
-  .author-role {
-    display: inline-block;
-    margin-left: 9px;
-    padding: 3px 9px;
-    border-radius: 999px;
-    background: var(--coral-soft);
-    color: var(--coral);
-    font-size: 10px;
-    font-weight: 850;
-    letter-spacing: .07em;
-    text-transform: uppercase;
-    white-space: nowrap;
-    vertical-align: 1px;
-  }
-
-  /* Collaborations 世界地图：插在 Teaching 和 News 之间，间距沿用相邻 section 的节奏 */
-  .collab-section { padding-top: 80px; }
-  .collab-caption { color: var(--body); max-width: 560px; margin: 0 0 28px; font-size: 15px; line-height: 1.7; }
-  .collab-map { background: var(--warm); border: 1px solid var(--line); padding: 18px; }
-  .collab-map img, .collab-map svg { width: 100%; height: auto; display: block; }
-
-  /* 侧栏绿框：访问量与点赞（白字，沿用 .sidebar-cv 的绿底尺寸） */
-  .sidebar-stats { background: var(--coral); color: #fff; min-height: 76px; margin-top: 16px; padding: 15px 20px; max-width: 340px; display: flex; flex-direction: column; justify-content: center; gap: 10px; }
-  .sidebar-stats > small { color: #ffffffb8; letter-spacing: .12em; text-transform: uppercase; font-size: 10px; font-weight: 600; text-align: center; }
-  .sidebar-stats .stats-row { display: flex; align-items: center; justify-content: center; gap: 22px; }
-  .sidebar-stats .stat { display: inline-flex; align-items: center; gap: 7px; color: #fff; }
-  .sidebar-stats .stat-ico { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-  .sidebar-stats .stat-lbl { font-size: 10px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; color: #ffffffcc; }
-  .sidebar-stats .stat-num { font-size: 15px; font-weight: 800; font-variant-numeric: tabular-nums; }
-  .sidebar-stats .stat-like { background: none; border: 0; padding: 0; margin: 0; font: inherit; cursor: pointer; transition: opacity .18s, transform .12s; }
-  .sidebar-stats .stat-like:hover { opacity: .82; }
-  .sidebar-stats .stat-like:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
-  .sidebar-stats .stat-like.is-liked .stat-ico { fill: #fff; }
-  .sidebar-stats .stat-like.is-bump { transform: scale(1.1); }
-  /* 绿框下半部分：学术主页链接，白色圆底图标 + 小号名称，与上方统计用细线分隔 */
-  .sidebar-stats .stats-profiles { display: flex; justify-content: center; gap: 18px; margin-top: 4px; padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, .18); }
-  .sidebar-stats .stats-profiles a { display: flex; flex-direction: column; align-items: center; gap: 6px; width: 54px; color: #fff; }
-  .sidebar-stats .sp-badge { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 50%; background: rgba(255, 255, 255, .12); border: 1px solid rgba(255, 255, 255, .24); transition: background .18s, transform .18s; }
-  .sidebar-stats .sp-badge svg { width: 16px; height: 16px; fill: currentColor; }
-  .sidebar-stats .sp-name { font-size: 9px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; color: #ffffffcc; transition: color .18s; }
-  .sidebar-stats .stats-profiles a:hover .sp-badge { background: rgba(255, 255, 255, .28); transform: translateY(-1px); }
-  .sidebar-stats .stats-profiles a:hover .sp-name { color: #fff; }
-  .sidebar-stats .stats-profiles a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; border-radius: 6px; }
-</style>
+<link rel="stylesheet" href="assets/redesign.css"/>
 </head>
 <body>
 <main id="top">
@@ -135,14 +27,26 @@
         <a href="#about">About</a>
         <a href="#grants">Grants</a>
         <a href="#research">Research</a>
+        <a href="#service">Service</a>
         <a href="#awards">Awards</a>
         <a href="#teaching">Teaching</a>
         <a href="#collaborations">Collaborations</a>
         <a href="#news">News</a>
       </nav>
-      <a class="masthead-cv" href="cv/CV.pdf" target="_blank" rel="noreferrer">Download CV <span aria-hidden="true">↓</span></a>
+      <a class="masthead-cv" href="cv/CV.pdf" target="_blank" rel="noreferrer" title="Download Chinese CV (PDF)">CV <span class="cv-lang">中文</span> <span aria-hidden="true">↓</span></a>
     </div>
   </header>
+
+  <nav class="mobile-nav" aria-label="Quick section navigation">
+    <a href="#about">About</a>
+    <a href="#grants">Grants</a>
+    <a href="#research">Research</a>
+    <a href="#service">Service</a>
+    <a href="#awards">Awards</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#collaborations">Network</a>
+    <a href="#news">News</a>
+  </nav>
 
   <div class="site-frame">
     <aside class="profile-sidebar" aria-label="Profile and contact">
@@ -150,23 +54,11 @@
         <img src="portrait.jpg" alt="Portrait of Qing Ji" onerror="this.onerror=null;this.src='portrait-placeholder.svg'"/>
       </div>
 
-      <div class="sidebar-stats">
-        <small>Page stats</small>
-        <div class="stats-row">
-          <span class="stat" title="Total page views">
-            <svg class="stat-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
-            <span class="stat-lbl">Views</span>
-            <b class="stat-num" id="busuanzi_value_site_pv">·</b>
-          </span>
-          <button type="button" class="stat stat-like" id="likeBtn" aria-pressed="false" aria-label="Like this page">
-            <svg class="stat-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.35-9.5-8.5C1 8.5 2.5 5.5 5.5 5.5c2 0 3.2 1.2 4 2.3.8-1.1 2-2.3 4-2.3 3 0 4.5 3 3 6-2.5 4.15-9.5 8.5-9.5 8.5Z"/></svg>
-            <span class="stat-lbl">Likes</span>
-            <b class="stat-num" id="likeCount">·</b>
-          </button>
-        </div>
-        <div class="stats-profiles">
+      <div class="sidebar-profiles-card">
+        <small>Academic Profiles</small>
+        <div class="profiles-row">
           <a href="https://www.scopus.com/authid/detail.uri?authorId=57946780600" target="_blank" rel="noopener noreferrer" aria-label="Scopus" title="Scopus">
-            <span class="sp-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12"/><path transform="translate(4.5 4.5) scale(.625)" style="fill:#527168" d="M24 19.059l-.14-1.777c-1.426.772-2.945 1.076-4.465 1.076-3.319 0-5.96-2.782-5.96-6.475 0-3.903 2.595-6.31 5.633-6.31 1.917 0 3.39.303 4.792 1.075L24 4.895c-1.286-.608-2.337-.889-4.698-.889-4.534 0-7.97 3.53-7.97 8.017 0 5.12 4.09 7.924 7.9 7.924 1.916 0 3.506-.257 4.768-.888zm-14.954-3.46c0-2.22-1.964-3.225-3.857-4.347C3.716 10.364 2.15 9.756 2.15 8.12c0-1.215.889-2.548 2.642-2.548 1.519 0 2.57.234 3.903 1.029l.117-1.847c-1.239-.514-2.127-.748-4.137-.748C1.8 4.006.047 5.876.047 8.26c0 2.384 2.103 3.413 4.02 4.581 1.426.865 2.922 1.45 2.922 2.992 0 1.496-1.333 2.571-2.922 2.571-1.566 0-2.594-.35-3.786-1.075L0 19.176c1.215.56 2.454.818 4.16.818 2.385 0 4.885-1.473 4.885-4.395z"/></svg></span>
+            <span class="sp-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12"/><path transform="translate(4.5 4.5) scale(.625)" style="fill:#4a6b62" d="M24 19.059l-.14-1.777c-1.426.772-2.945 1.076-4.465 1.076-3.319 0-5.96-2.782-5.96-6.475 0-3.903 2.595-6.31 5.633-6.31 1.917 0 3.39.303 4.792 1.075L24 4.895c-1.286-.608-2.337-.889-4.698-.889-4.534 0-7.97 3.53-7.97 8.017 0 5.12 4.09 7.924 7.9 7.924 1.916 0 3.506-.257 4.768-.888zm-14.954-3.46c0-2.22-1.964-3.225-3.857-4.347C3.716 10.364 2.15 9.756 2.15 8.12c0-1.215.889-2.548 2.642-2.548 1.519 0 2.57.234 3.903 1.029l.117-1.847c-1.239-.514-2.127-.748-4.137-.748C1.8 4.006.047 5.876.047 8.26c0 2.384 2.103 3.413 4.02 4.581 1.426.865 2.922 1.45 2.922 2.992 0 1.496-1.333 2.571-2.922 2.571-1.566 0-2.594-.35-3.786-1.075L0 19.176c1.215.56 2.454.818 4.16.818 2.385 0 4.885-1.473 4.885-4.395z"/></svg></span>
             <span class="sp-name">Scopus</span>
           </a>
           <a href="https://orcid.org/0000-0001-7336-8963" target="_blank" rel="noopener noreferrer" aria-label="ORCID" title="ORCID">
@@ -182,19 +74,55 @@
 
       <div class="sidebar-block">
         <h2>Contact</h2>
-        <a href="mailto:jiqing@cup.edu.cn">jiqing@cup.edu.cn</a>
-        <p>School of Economics and Management<br/>China University of Petroleum (Beijing)<br/>Beijing, China</p>
+        <div class="email-row">
+          <a href="mailto:jiqing@cup.edu.cn">jiqing@cup.edu.cn</a>
+          <button type="button" class="copy-email-btn" id="copyEmailBtn" data-email="jiqing@cup.edu.cn" aria-label="Copy email address">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span>Copy</span>
+          </button>
+        </div>
+        <p class="sidebar-affiliation">School of Economics and Management<br/>China University of Petroleum (Beijing)<br/>Beijing, China</p>
       </div>
 
+      <div class="sidebar-stats-mini" aria-label="Page statistics">
+        <span class="stat" title="Total page views">
+          <svg class="stat-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+          <span class="stat-lbl">Views</span>
+          <b class="stat-num" id="busuanzi_value_site_pv">·</b>
+        </span>
+        <button type="button" class="stat stat-like" id="likeBtn" aria-pressed="false" aria-label="Like this page">
+          <svg class="stat-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.35-9.5-8.5C1 8.5 2.5 5.5 5.5 5.5c2 0 3.2 1.2 4 2.3.8-1.1 2-2.3 4-2.3 3 0 4.5 3 3 6-2.5 4.15-9.5 8.5-9.5 8.5Z"/></svg>
+          <b class="stat-num" id="likeCount">·</b>
+        </button>
+      </div>
     </aside>
 
     <article class="main-column">
       <section class="intro" id="about">
         <p class="eyebrow">Empirical Industrial Organization</p>
-        <h1>Qing Ji</h1>
+        <h1>Qing Ji <span>吉庆</span></h1>
         <div class="role-lines">
           <strong>Assistant Professor of Economics</strong>
           <span>School of Economics and Management, China University of Petroleum (Beijing)</span>
+        </div>
+
+        <div class="highlights-strip" aria-label="Research highlights">
+          <div class="highlight-item">
+            <span class="highlight-num">14</span>
+            <span class="highlight-label">Peer-reviewed Papers</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-num">6</span>
+            <span class="highlight-label">First / Corr. Author</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-num">3</span>
+            <span class="highlight-label">PI Research Grants</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-num">2</span>
+            <span class="highlight-label">ATRS Paper Awards</span>
+          </div>
         </div>
       </section>
 
@@ -207,32 +135,48 @@
 
       <section class="text-section interests">
         <div class="ruled-heading"><span></span><h2>Research Interests</h2></div>
-        <p><strong>Substantive areas:</strong> empirical industrial organization, aviation decarbonization, carbon markets and carbon pricing, automobile markets and vehicle policy, energy and climate policy.</p>
-        <p><strong>Methods:</strong> structural estimation, causal inference, applied econometrics, and game theory.</p>
+        <div class="interest-group">
+          <span class="interest-key">Substantive areas</span>
+          <span class="interest-chip">Empirical industrial organization</span>
+          <span class="interest-chip">Aviation decarbonization</span>
+          <span class="interest-chip">Carbon markets &amp; pricing</span>
+          <span class="interest-chip">Automobile markets &amp; vehicle policy</span>
+          <span class="interest-chip">Low-altitude economy</span>
+          <span class="interest-chip">Energy &amp; climate policy</span>
+        </div>
+        <div class="interest-group">
+          <span class="interest-key">Methods</span>
+          <span class="interest-chip interest-chip--method">Structural estimation</span>
+          <span class="interest-chip interest-chip--method">Causal inference</span>
+          <span class="interest-chip interest-chip--method">Applied econometrics</span>
+          <span class="interest-chip interest-chip--method">Game theory</span>
+        </div>
       </section>
 
       <section class="education-section">
         <div class="major-heading">
-          <p>Background</p>
-          <h2>Education</h2>
+          <div>
+            <p>Background</p>
+            <h2>Education</h2>
+          </div>
         </div>
         <div class="education-list">
           <article class="education-row">
-            <time>2018-2023</time>
+            <time>2018–2023</time>
             <div>
               <h3>PhD in Management Science and Engineering</h3>
               <p>School of Economics and Management, Beihang University<br/>Department of Agricultural and Resource Economics, North Carolina State University (Joint PhD Training)</p>
             </div>
           </article>
           <article class="education-row">
-            <time>2015-2017</time>
+            <time>2015–2017</time>
             <div>
               <h3>MSc in Industrial Economics</h3>
               <p>China University of Petroleum (Beijing)</p>
             </div>
           </article>
           <article class="education-row">
-            <time>2010-2014</time>
+            <time>2010–2014</time>
             <div>
               <h3>BEng in Engineering Management</h3>
               <p>Xi'an Shiyou University</p>
@@ -243,35 +187,53 @@
 
       <section class="education-section" id="grants">
         <div class="major-heading">
-          <p>Funding</p>
-          <h2>Grants</h2>
+          <div>
+            <p>Funding</p>
+            <h2>Grants</h2>
+          </div>
+          <span class="section-meta">3 projects as PI</span>
         </div>
-        <div class="year-filter" role="group" aria-label="Filter grants by year" data-target="grant-list">
-          <button type="button" class="is-active" data-year="2026" aria-pressed="true"><span class="year-label">2026</span> <span class="year-count">(1)</span></button>
+        <div class="year-filter" role="group" aria-label="Filter grants by year" data-target="grant-list" data-default="all">
+          <button type="button" class="is-active" data-year="all" aria-pressed="true"><span class="year-label">All</span> <span class="year-count">(3)</span></button>
+          <button type="button" data-year="2026" aria-pressed="false"><span class="year-label">2026</span> <span class="year-count">(1)</span></button>
           <button type="button" data-year="2024" aria-pressed="false"><span class="year-label">2024</span> <span class="year-count">(1)</span></button>
           <button type="button" data-year="2023" aria-pressed="false"><span class="year-label">2023</span> <span class="year-count">(1)</span></button>
-          <button type="button" data-year="all" aria-pressed="false"><span class="year-label">All</span> <span class="year-count">(3)</span></button>
         </div>
         <div class="education-list" id="grant-list">
           <article class="education-row" data-year="2026">
             <time>2026</time>
             <div>
               <h3>Carbon Cost Pass Through, Emissions Reduction, and Social Welfare Impacts in the Civil Aviation Industry under Carbon Market Policy</h3>
-              <p>National Natural Science Foundation of China, Young Scientists Fund (Category C), No. 72603376. Principal Investigator, 2027.01 to 2029.12.</p>
+              <p>National Natural Science Foundation of China, Young Scientists Fund (Category C).</p>
+              <div class="grant-meta">
+                <span class="grant-pill">Principal Investigator</span>
+                <span class="grant-pill grant-pill--muted">No. 72603376</span>
+                <span class="grant-pill grant-pill--muted">2027.01–2029.12</span>
+              </div>
             </div>
           </article>
           <article class="education-row" data-year="2024">
             <time>2024</time>
             <div>
               <h3>Optimizing Emission Reduction Pathways for China's Civil Aviation under the Dual Carbon Goals</h3>
-              <p>China Postdoctoral Science Foundation, General Program, No. 2024M763637. Principal Investigator, 2025.01 to 2025.08.</p>
+              <p>China Postdoctoral Science Foundation, General Program.</p>
+              <div class="grant-meta">
+                <span class="grant-pill">Principal Investigator</span>
+                <span class="grant-pill grant-pill--muted">No. 2024M763637</span>
+                <span class="grant-pill grant-pill--muted">2025.01–2025.08</span>
+              </div>
             </div>
           </article>
           <article class="education-row" data-year="2023">
             <time>2023</time>
             <div>
               <h3>Emission Reduction Pathways and Policies for China's Civil Aviation under the Dual Carbon Goals</h3>
-              <p>Fundamental Research Funds for the Central Universities, No. ZX20230268. Principal Investigator, 2023.07 to 2025.12.</p>
+              <p>Fundamental Research Funds for the Central Universities.</p>
+              <div class="grant-meta">
+                <span class="grant-pill">Principal Investigator</span>
+                <span class="grant-pill grant-pill--muted">No. ZX20230268</span>
+                <span class="grant-pill grant-pill--muted">2023.07–2025.12</span>
+              </div>
             </div>
           </article>
         </div>
@@ -279,287 +241,362 @@
 
       <section class="research-section" id="research">
         <div class="major-heading">
-          <p>Selected Research</p>
-          <h2>Publications</h2>
+          <div>
+            <p>Peer-Reviewed Research</p>
+            <h2>Publications</h2>
+          </div>
+          <span class="section-meta" id="pubCountStatus">Showing 14 of 14</span>
         </div>
-        <div class="year-filter" role="group" aria-label="Filter publications by year" data-target="publication-list">
-          <button type="button" data-year="2027" aria-pressed="false"><span class="year-label">2027</span> <span class="year-count">(2)</span></button>
-          <button type="button" class="is-active" data-year="2026" aria-pressed="true"><span class="year-label">2026</span> <span class="year-count">(6)</span></button>
-          <button type="button" data-year="2025" aria-pressed="false"><span class="year-label">2025</span> <span class="year-count">(3)</span></button>
-          <button type="button" data-year="2024" aria-pressed="false"><span class="year-label">2024</span> <span class="year-count">(2)</span></button>
-          <button type="button" data-year="2022" aria-pressed="false"><span class="year-label">2022</span> <span class="year-count">(1)</span></button>
-          <button type="button" data-year="all" aria-pressed="false"><span class="year-label">All</span> <span class="year-count">(11)</span></button>
+
+        <div class="filter-toolbar" role="region" aria-label="Filter publications">
+          <div class="filter-line" id="pubViewFilter">
+            <span class="filter-line-label">Focus</span>
+            <button type="button" class="filter-pill is-active" data-view="all" aria-pressed="true">All <span class="year-count">(14)</span></button>
+            <button type="button" class="filter-pill" data-view="lead" aria-pressed="false">First / Corr. <span class="year-count">(6)</span></button>
+            <button type="button" class="filter-pill" data-view="aviation" aria-pressed="false">Aviation <span class="year-count">(10)</span></button>
+            <button type="button" class="filter-pill" data-view="mobility" aria-pressed="false">Mobility &amp; EV <span class="year-count">(3)</span></button>
+            <button type="button" class="filter-pill" data-view="carbon" aria-pressed="false">Carbon &amp; Climate <span class="year-count">(1)</span></button>
+          </div>
+          <div class="filter-line" id="pubYearFilter">
+            <span class="filter-line-label">Year</span>
+            <button type="button" class="filter-pill is-active" data-year="all" aria-pressed="true">All <span class="year-count">(14)</span></button>
+            <button type="button" class="filter-pill" data-year="2027" aria-pressed="false">2027 <span class="year-count">(2)</span></button>
+            <button type="button" class="filter-pill" data-year="2026" aria-pressed="false">2026 <span class="year-count">(6)</span></button>
+            <button type="button" class="filter-pill" data-year="2025" aria-pressed="false">2025 <span class="year-count">(3)</span></button>
+            <button type="button" class="filter-pill" data-year="2024" aria-pressed="false">2024 <span class="year-count">(2)</span></button>
+            <button type="button" class="filter-pill" data-year="2022" aria-pressed="false">2022 <span class="year-count">(1)</span></button>
+          </div>
         </div>
+
         <div class="paper-list" id="publication-list">
-          <article class="paper-row" data-year="2027">
+          <article class="paper-row" id="paper-01" data-year="2027" data-lead="true" data-topic="aviation" data-journal="Transportation Research Part E: Logistics and Transportation Review" data-volume="217" data-pages="105306" data-doi="10.1016/j.tre.2026.105306" data-bib-key="wang2027hsr" data-bib-authors="Wang, Chunan and Hu, Yuqing and Wang, Xiaoqian and Bi, Tianyi and Yin, Yingying and Liao, Weijun and Ji, Qing">
             <div class="paper-illustration">
               <img src="paper-art/hsr-speedup.svg" alt="Line illustration of an accelerating high-speed train and a descending flight curve"/>
             </div>
             <div class="paper-content">
               <div class="paper-meta">
-                <span>01</span>
+                <span class="paper-idx">01</span>
                 <strong>TRE, 2027</strong>
+                <a class="paper-award-tag" href="#awards">ATRS 2026 China Chapter Best Paper</a>
               </div>
               <h3>Impacts of high-speed rail speed-up on China's aviation industry during 2026–2030: Based on weighted similarity algorithms and machine learning</h3>
               <p class="coauthors">Chunan Wang, Yuqing Hu, Xiaoqian Wang, Tianyi Bi, Yingying Yin, Weijun Liao, <strong>Qing Ji</strong><span class="author-role">Corresponding author</span></p>
               <p class="paper-description"><em>Transportation Research Part E: Logistics and Transportation Review</em>, 217, 105306.</p>
               <div class="paper-links">
-                <a href="https://doi.org/10.1016/j.tre.2026.105306" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <a class="paper-action-link" href="https://doi.org/10.1016/j.tre.2026.105306" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <button type="button" class="bibtex-btn">BibTeX</button>
                 <a href="https://plu.mx/plum/a/?doi=10.1016/j.tre.2026.105306" class="plumx-plum-print-popup" data-badge="true"></a>
               </div>
             </div>
           </article>
 
-          <article class="paper-row" data-year="2027">
+          <article class="paper-row" id="paper-02" data-year="2027" data-lead="false" data-topic="mobility" data-journal="Transportation Research Part E: Logistics and Transportation Review" data-volume="217" data-pages="105284" data-doi="10.1016/j.tre.2026.105284" data-bib-key="liao2027robotaxi" data-bib-authors="Liao, Weijun and Ji, Qing and Wang, Hua and Long, Jiancheng">
             <div class="paper-illustration">
               <img src="paper-art/robotaxi.svg" alt="Line illustration of an autonomous car with a roof sensor emitting signals"/>
             </div>
             <div class="paper-content">
               <div class="paper-meta">
-                <span>02</span>
+                <span class="paper-idx">02</span>
                 <strong>TRE, 2027</strong>
               </div>
               <h3>How will robotaxis reshape the ride-hailing market? Impacts of robotaxi deployment scale, subsidy level and social responsibility</h3>
               <p class="coauthors">Weijun Liao, <strong>Qing Ji</strong>, Hua Wang, Jiancheng Long</p>
               <p class="paper-description"><em>Transportation Research Part E: Logistics and Transportation Review</em>, 217, 105284.</p>
               <div class="paper-links">
-                <a href="https://doi.org/10.1016/j.tre.2026.105284" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <a class="paper-action-link" href="https://doi.org/10.1016/j.tre.2026.105284" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <button type="button" class="bibtex-btn">BibTeX</button>
                 <a href="https://plu.mx/plum/a/?doi=10.1016/j.tre.2026.105284" class="plumx-plum-print-popup" data-badge="true"></a>
               </div>
             </div>
           </article>
 
-          <article class="paper-row" data-year="2026">
+          <article class="paper-row" id="paper-03" data-year="2026" data-lead="true" data-topic="mobility" data-journal="Journal of the Association of Environmental and Resource Economists" data-volume="13" data-number="1" data-pages="1--40" data-doi="10.1086/737533" data-bib-key="ji2026ev" data-bib-authors="Ji, Qing and Wang, Chunan and Zheng, Xiaoyong and Fan, Ying">
             <div class="paper-illustration">
               <img src="paper-art/ev-subsidies.svg" alt="Line illustration of an electric vehicle and a charging bolt"/>
             </div>
             <div class="paper-content">
               <div class="paper-meta">
-                <span>03</span>
+                <span class="paper-idx">03</span>
                 <strong>JAERE, 2026</strong>
               </div>
               <h3>Quantifying the welfare effects of electric vehicle subsidies: Evidence from China</h3>
               <p class="coauthors"><strong>Qing Ji</strong>, Chunan Wang, Xiaoyong Zheng, Ying Fan<span class="author-role">First author</span></p>
-              <p class="paper-description"><em>Journal of the Association of Environmental and Resource Economists</em>, 13(1), 1 to 40.</p>
+              <p class="paper-description"><em>Journal of the Association of Environmental and Resource Economists</em>, 13(1), 1–40.</p>
               <div class="paper-links">
-                <a href="https://doi.org/10.1086/737533" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <a class="paper-action-link" href="https://doi.org/10.1086/737533" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <button type="button" class="bibtex-btn">BibTeX</button>
                 <a href="https://plu.mx/plum/a/?doi=10.1086/737533" class="plumx-plum-print-popup" data-badge="true"></a>
               </div>
             </div>
           </article>
 
-          <article class="paper-row" data-year="2026">
+          <article class="paper-row" id="paper-04" data-year="2026" data-lead="true" data-topic="aviation" data-journal="Transportation Research Part A: Policy and Practice" data-volume="205" data-pages="104865" data-doi="10.1016/j.tra.2026.104865" data-bib-key="ji2026hsr" data-bib-authors="Ji, Qing and Yue, Shuai and Wang, Chunan and Fan, Ying">
             <div class="paper-illustration">
               <img src="paper-art/hsr-aviation.svg" alt="Line illustration of a high-speed train and an aircraft"/>
             </div>
             <div class="paper-content">
               <div class="paper-meta">
-                <span>04</span>
+                <span class="paper-idx">04</span>
                 <strong>TRA, 2026</strong>
               </div>
-              <h3>Is the opening of high-speed rail conducive to aviation carbon reduction? Evidence from Beijing-Shanghai market in China</h3>
+              <h3>Is the opening of high-speed rail conducive to aviation carbon reduction? Evidence from Beijing–Shanghai market in China</h3>
               <p class="coauthors"><strong>Qing Ji</strong>, Shuai Yue, Chunan Wang, Ying Fan<span class="author-role">First author</span></p>
               <p class="paper-description"><em>Transportation Research Part A: Policy and Practice</em>, 205, 104865.</p>
               <div class="paper-links">
-                <a href="https://doi.org/10.1016/j.tra.2026.104865" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <a class="paper-action-link" href="https://doi.org/10.1016/j.tra.2026.104865" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <button type="button" class="bibtex-btn">BibTeX</button>
                 <a href="https://plu.mx/plum/a/?doi=10.1016/j.tra.2026.104865" class="plumx-plum-print-popup" data-badge="true"></a>
               </div>
             </div>
           </article>
 
-          <article class="paper-row" data-year="2026">
+          <article class="paper-row" id="paper-05" data-year="2026" data-lead="false" data-topic="aviation" data-journal="Transportation Research Part D: Transport and Environment" data-volume="158" data-pages="105470" data-doi="10.1016/j.trd.2026.105470" data-bib-key="yue2026tankering" data-bib-authors="Yue, Shuai and Ji, Qing and Wang, Chunan and Jiang, Changmin and Zhang, Anming">
             <div class="paper-illustration">
               <img src="paper-art/fuel-tradeoff.svg" alt="Line illustration of a balance weighing fuel against emissions"/>
             </div>
             <div class="paper-content">
               <div class="paper-meta">
-                <span>05</span>
+                <span class="paper-idx">05</span>
                 <strong>TRD, 2026</strong>
               </div>
               <h3>Penny wise, emission foolish? Quantifying the economic and environmental trade-offs of fuel tankering strategy</h3>
               <p class="coauthors">Shuai Yue, <strong>Qing Ji</strong>, Chunan Wang, Changmin Jiang, Anming Zhang</p>
               <p class="paper-description"><em>Transportation Research Part D: Transport and Environment</em>, 158, 105470.</p>
               <div class="paper-links">
-                <a href="https://doi.org/10.1016/j.trd.2026.105470" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <a class="paper-action-link" href="https://doi.org/10.1016/j.trd.2026.105470" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <button type="button" class="bibtex-btn">BibTeX</button>
                 <a href="https://plu.mx/plum/a/?doi=10.1016/j.trd.2026.105470" class="plumx-plum-print-popup" data-badge="true"></a>
               </div>
             </div>
           </article>
 
-          <article class="paper-row" data-year="2026">
+          <article class="paper-row" id="paper-06" data-year="2026" data-lead="false" data-topic="aviation" data-journal="Transportation Research Part D: Transport and Environment" data-volume="154" data-pages="105286" data-doi="10.1016/j.trd.2026.105286" data-bib-key="liao2026uneven" data-bib-authors="Liao, Weijun and Yue, Shuai and Wang, Xiaoqian and Cao, Fangyu and Ji, Qing and Wang, Chunan and Fan, Ying">
             <div class="paper-illustration">
               <img src="paper-art/uneven-skies.svg" alt="Line illustration of a globe with a flight path"/>
             </div>
             <div class="paper-content">
               <div class="paper-meta">
-                <span>06</span>
+                <span class="paper-idx">06</span>
                 <strong>TRD, 2026</strong>
               </div>
               <h3>Uneven skies: Long-term global inventory and equity analysis of aviation emissions</h3>
               <p class="coauthors">Weijun Liao, Shuai Yue, Xiaoqian Wang, Fangyu Cao, <strong>Qing Ji</strong>, Chunan Wang, Ying Fan</p>
               <p class="paper-description"><em>Transportation Research Part D: Transport and Environment</em>, 154, 105286.</p>
               <div class="paper-links">
-                <a href="https://doi.org/10.1016/j.trd.2026.105286" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <a class="paper-action-link" href="https://doi.org/10.1016/j.trd.2026.105286" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <button type="button" class="bibtex-btn">BibTeX</button>
                 <a href="https://plu.mx/plum/a/?doi=10.1016/j.trd.2026.105286" class="plumx-plum-print-popup" data-badge="true"></a>
               </div>
             </div>
           </article>
 
-          <article class="paper-row" data-year="2026">
+          <article class="paper-row" id="paper-07" data-year="2026" data-lead="false" data-topic="aviation" data-journal="Transportation Research Part A: Policy and Practice" data-volume="204" data-pages="104853" data-doi="10.1016/j.tra.2025.104853" data-bib-key="wang2026cleaner" data-bib-authors="Wang, Chunan and Yin, Yingying and Yue, Shuai and Ji, Qing and Liao, Weijun">
             <div class="paper-illustration">
               <img src="paper-art/cleaner-skies.svg" alt="Line illustration of a leaf and an aircraft"/>
             </div>
             <div class="paper-content">
               <div class="paper-meta">
-                <span>07</span>
+                <span class="paper-idx">07</span>
                 <strong>TRA, 2026</strong>
               </div>
               <h3>Cleaner skies, greener flights: Empirical evidence from China</h3>
               <p class="coauthors">Chunan Wang, Yingying Yin, Shuai Yue, <strong>Qing Ji</strong>, Weijun Liao</p>
               <p class="paper-description"><em>Transportation Research Part A: Policy and Practice</em>, 204, 104853.</p>
               <div class="paper-links">
-                <a href="https://doi.org/10.1016/j.tra.2025.104853" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <a class="paper-action-link" href="https://doi.org/10.1016/j.tra.2025.104853" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <button type="button" class="bibtex-btn">BibTeX</button>
                 <a href="https://plu.mx/plum/a/?doi=10.1016/j.tra.2025.104853" class="plumx-plum-print-popup" data-badge="true"></a>
               </div>
             </div>
           </article>
 
-          <article class="paper-row" data-year="2026">
+          <article class="paper-row" id="paper-08" data-year="2026" data-lead="false" data-topic="carbon" data-journal="Sustainable Production and Consumption" data-volume="69" data-pages="200--219" data-doi="10.1016/j.spc.2026.09.012" data-bib-key="xiao2026carbon" data-bib-authors="Xiao, Bowen and Guo, Xiaodan and Fan, Ying and Yu, Xing and Ji, Qing and Cui, Lianbiao and Liang, Zhuang">
             <div class="paper-illustration">
               <img src="paper-art/carbon-pricing.svg" alt="Line illustration of a price coin, a downward arrow, and a sprout"/>
             </div>
             <div class="paper-content">
               <div class="paper-meta">
-                <span>08</span>
+                <span class="paper-idx">08</span>
                 <strong>SPC, 2026</strong>
               </div>
               <h3>Carbon pricing for intergenerational social welfare maximization and the net-zero transition</h3>
               <p class="coauthors">Bowen Xiao, Xiaodan Guo, Ying Fan, Xing Yu, <strong>Qing Ji</strong>, Lianbiao Cui, Zhuang Liang</p>
-              <p class="paper-description"><em>Sustainable Production and Consumption</em>, 69, 200 to 219.</p>
+              <p class="paper-description"><em>Sustainable Production and Consumption</em>, 69, 200–219.</p>
               <div class="paper-links">
-                <a href="https://doi.org/10.1016/j.spc.2026.09.012" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <a class="paper-action-link" href="https://doi.org/10.1016/j.spc.2026.09.012" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <button type="button" class="bibtex-btn">BibTeX</button>
                 <a href="https://plu.mx/plum/a/?doi=10.1016/j.spc.2026.09.012" class="plumx-plum-print-popup" data-badge="true"></a>
               </div>
             </div>
           </article>
 
-          <article class="paper-row" data-year="2025">
+          <article class="paper-row" id="paper-09" data-year="2025" data-lead="true" data-topic="aviation" data-journal="Transportation Research Part E: Logistics and Transportation Review" data-volume="202" data-pages="104337" data-doi="10.1016/j.tre.2025.104337" data-bib-key="wang2025tankering" data-bib-authors="Wang, Chunan and Yue, Shuai and Liao, Weijun and Ji, Qing and Zhang, Anming">
             <div class="paper-illustration">
               <img src="paper-art/fuel-tankering.svg" alt="Line illustration of an aircraft and a fuel tank"/>
             </div>
             <div class="paper-content">
               <div class="paper-meta">
-                <span>09</span>
+                <span class="paper-idx">09</span>
                 <strong>TRE, 2025</strong>
               </div>
               <h3>Environmental and welfare effects of airline fuel tankering strategy</h3>
               <p class="coauthors">Chunan Wang, Shuai Yue, Weijun Liao, <strong>Qing Ji</strong>, Anming Zhang<span class="author-role">Corresponding author</span></p>
               <p class="paper-description"><em>Transportation Research Part E: Logistics and Transportation Review</em>, 202, 104337.</p>
               <div class="paper-links">
-                <a href="https://doi.org/10.1016/j.tre.2025.104337" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <a class="paper-action-link" href="https://doi.org/10.1016/j.tre.2025.104337" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <button type="button" class="bibtex-btn">BibTeX</button>
                 <a href="https://plu.mx/plum/a/?doi=10.1016/j.tre.2025.104337" class="plumx-plum-print-popup" data-badge="true"></a>
               </div>
             </div>
           </article>
 
-          <article class="paper-row" data-year="2025">
+          <article class="paper-row" id="paper-10" data-year="2025" data-lead="false" data-topic="aviation" data-journal="Transport Economics and Management" data-volume="3" data-pages="346--365" data-doi="10.1016/j.team.2025.09.002" data-bib-key="liu2025meteorological" data-bib-authors="Liu, Xiaokang and Mao, Chengze and Yue, Shuai and Ji, Qing and Wang, Chunan">
             <div class="paper-illustration">
               <img src="paper-art/meteorology.svg" alt="Line illustration of clouds above an aircraft on a runway"/>
             </div>
             <div class="paper-content">
               <div class="paper-meta">
-                <span>10</span>
+                <span class="paper-idx">10</span>
                 <strong>TEAM, 2025</strong>
               </div>
               <h3>Meteorological impacts on aviation carbon emissions during takeoff and landing at 25 major global airports</h3>
-              <p class="coauthors">Xin Liu, Chen Mao, Shuai Yue, <strong>Qing Ji</strong>, Chunan Wang</p>
-              <p class="paper-description"><em>Transport Economics and Management</em>, 3, 346 to 365.</p>
+              <p class="coauthors">Xiaokang Liu, Chengze Mao, Shuai Yue, <strong>Qing Ji</strong>, Chunan Wang</p>
+              <p class="paper-description"><em>Transport Economics and Management</em>, 3, 346–365.</p>
+              <div class="paper-links">
+                <a class="paper-action-link" href="https://doi.org/10.1016/j.team.2025.09.002" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <button type="button" class="bibtex-btn">BibTeX</button>
+                <a href="https://plu.mx/plum/a/?doi=10.1016/j.team.2025.09.002" class="plumx-plum-print-popup" data-badge="true"></a>
+              </div>
             </div>
           </article>
 
-          <article class="paper-row" data-year="2025">
+          <article class="paper-row" id="paper-11" data-year="2025" data-lead="false" data-topic="aviation" data-journal="Journal of Air Transport Management" data-volume="126" data-pages="102800" data-doi="10.1016/j.jairtraman.2025.102800" data-bib-key="yue2025financial" data-bib-authors="Yue, Shuai and Liao, Weijun and Ji, Qing and Wang, Chunan">
             <div class="paper-illustration">
               <img src="paper-art/financial-perf.svg" alt="Line illustration of a performance chart and an aircraft"/>
             </div>
             <div class="paper-content">
               <div class="paper-meta">
-                <span>11</span>
+                <span class="paper-idx">11</span>
                 <strong>JATM, 2025</strong>
               </div>
               <h3>The effect of financial performance on aviation carbon emissions</h3>
               <p class="coauthors">Shuai Yue, Weijun Liao, <strong>Qing Ji</strong>, Chunan Wang</p>
               <p class="paper-description"><em>Journal of Air Transport Management</em>, 126, 102800.</p>
               <div class="paper-links">
-                <a href="https://doi.org/10.1016/j.jairtraman.2025.102800" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <a class="paper-action-link" href="https://doi.org/10.1016/j.jairtraman.2025.102800" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <button type="button" class="bibtex-btn">BibTeX</button>
                 <a href="https://plu.mx/plum/a/?doi=10.1016/j.jairtraman.2025.102800" class="plumx-plum-print-popup" data-badge="true"></a>
               </div>
             </div>
           </article>
 
-          <article class="paper-row" data-year="2024">
+          <article class="paper-row" id="paper-12" data-year="2024" data-lead="true" data-topic="aviation" data-journal="Transport Policy" data-volume="159" data-pages="44--56" data-doi="10.1016/j.tranpol.2024.10.005" data-bib-key="ji2024liberalization" data-bib-authors="Ji, Qing and Liao, Weijun and Wang, Chunan and Fan, Ying">
             <div class="paper-illustration">
               <img src="paper-art/liberalization.svg" alt="Line illustration of city nodes connected by route arcs"/>
             </div>
             <div class="paper-content">
               <div class="paper-meta">
-                <span>12</span>
+                <span class="paper-idx">12</span>
                 <strong>TP, 2024</strong>
               </div>
               <h3>Environmental and social welfare effects of aviation liberalization: Evidence from Central Asia and China market</h3>
               <p class="coauthors"><strong>Qing Ji</strong>, Weijun Liao, Chunan Wang, Ying Fan<span class="author-role">Co-first author (1/2)</span></p>
-              <p class="paper-description"><em>Transport Policy</em>, 159, 44 to 56.</p>
+              <p class="paper-description"><em>Transport Policy</em>, 159, 44–56.</p>
               <div class="paper-links">
-                <a href="https://doi.org/10.1016/j.tranpol.2024.10.005" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <a class="paper-action-link" href="https://doi.org/10.1016/j.tranpol.2024.10.005" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <button type="button" class="bibtex-btn">BibTeX</button>
                 <a href="https://plu.mx/plum/a/?doi=10.1016/j.tranpol.2024.10.005" class="plumx-plum-print-popup" data-badge="true"></a>
               </div>
             </div>
           </article>
 
-          <article class="paper-row" data-year="2024">
+          <article class="paper-row" id="paper-13" data-year="2024" data-lead="false" data-topic="aviation" data-journal="Transport Economics and Management" data-volume="2" data-pages="227--241" data-bib-key="liao2024network" data-bib-authors="Liao, Weijun and Yin, Yingying and Ji, Qing and Wang, Chunan">
             <div class="paper-illustration">
               <img src="paper-art/carbon-network.svg" alt="Line illustration of an airline network and a price tag"/>
             </div>
             <div class="paper-content">
               <div class="paper-meta">
-                <span>13</span>
+                <span class="paper-idx">13</span>
                 <strong>TEAM, 2024</strong>
               </div>
               <h3>Carbon pricing and airline network selection: A four-network perspective</h3>
               <p class="coauthors">Weijun Liao, Yingying Yin, <strong>Qing Ji</strong>, Chunan Wang</p>
-              <p class="paper-description"><em>Transport Economics and Management</em>, 2, 227 to 241.</p>
+              <p class="paper-description"><em>Transport Economics and Management</em>, 2, 227–241.</p>
+              <div class="paper-links">
+                <button type="button" class="bibtex-btn">BibTeX</button>
+              </div>
             </div>
           </article>
 
-          <article class="paper-row" data-year="2022">
+          <article class="paper-row" id="paper-14" data-year="2022" data-lead="true" data-topic="mobility" data-journal="Energy Economics" data-volume="115" data-pages="106377" data-doi="10.1016/j.eneco.2022.106377" data-bib-key="ji2022tax" data-bib-authors="Ji, Qing and Wang, Chunan and Fan, Ying">
             <div class="paper-illustration">
               <img src="paper-art/purchase-tax.svg" alt="Line illustration of a vehicle and a tax tag"/>
             </div>
             <div class="paper-content">
               <div class="paper-meta">
-                <span>14</span>
+                <span class="paper-idx">14</span>
                 <strong>EE, 2022</strong>
               </div>
               <h3>Environmental and welfare effects of vehicle purchase tax: Evidence from China</h3>
               <p class="coauthors"><strong>Qing Ji</strong>, Chunan Wang, Ying Fan<span class="author-role">Co-first author (1/3)</span></p>
               <p class="paper-description"><em>Energy Economics</em>, 115, 106377.</p>
               <div class="paper-links">
-                <a href="https://doi.org/10.1016/j.eneco.2022.106377" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <a class="paper-action-link" href="https://doi.org/10.1016/j.eneco.2022.106377" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                <button type="button" class="bibtex-btn">BibTeX</button>
                 <a href="https://plu.mx/plum/a/?doi=10.1016/j.eneco.2022.106377" class="plumx-plum-print-popup" data-badge="true"></a>
               </div>
             </div>
           </article>
         </div>
+
+        <div class="empty-state" id="pubEmptyState" hidden>
+          No papers match this combination. <button type="button" id="resetPubFilters">Reset filters</button>
+        </div>
+      </section>
+
+      <section class="service-section" id="service">
+        <div class="major-heading">
+          <div>
+            <p>Community</p>
+            <h2>Academic Service</h2>
+          </div>
+          <span class="section-meta">7 journals reviewed</span>
+        </div>
+        <div class="service-grid">
+          <div class="service-block">
+            <h3>Affiliations &amp; Memberships</h3>
+            <ul class="service-list">
+              <li><strong>Adjunct Associate Researcher</strong>, Green and Low Carbon Aviation Center, Laboratory for Low Carbon Governance and Intelligent Policy (LLIG), Beihang University.</li>
+              <li><strong>Member</strong>, Energy and Resource Systems Engineering Branch, Systems Engineering Society of China.</li>
+            </ul>
+          </div>
+          <div class="service-block">
+            <h3>Anonymous Referee</h3>
+            <div class="referee-chips">
+              <span class="referee-chip">Transportation Research Part A: Policy and Practice</span>
+              <span class="referee-chip">Transportation Research Part D: Transport and Environment</span>
+              <span class="referee-chip">Energy Economics</span>
+              <span class="referee-chip">Transport Policy</span>
+              <span class="referee-chip">Journal of Air Transport Management</span>
+              <span class="referee-chip">Transport Economics and Management</span>
+              <span class="referee-chip">Frontiers in Energy Research</span>
+            </div>
+          </div>
+        </div>
       </section>
 
       <section class="research-section" id="awards">
         <div class="major-heading">
-          <p>Recognition</p>
-          <h2>Awards</h2>
+          <div>
+            <p>Recognition</p>
+            <h2>Awards</h2>
+          </div>
+          <span class="section-meta">2 international conference awards</span>
         </div>
-        <div class="year-filter" role="group" aria-label="Filter awards by year" data-target="award-list">
-          <button type="button" class="is-active" data-year="2026" aria-pressed="true"><span class="year-label">2026</span> <span class="year-count">(1)</span></button>
+        <div class="year-filter" role="group" aria-label="Filter awards by year" data-target="award-list" data-default="all">
+          <button type="button" class="is-active" data-year="all" aria-pressed="true"><span class="year-label">All</span> <span class="year-count">(2)</span></button>
+          <button type="button" data-year="2026" aria-pressed="false"><span class="year-label">2026</span> <span class="year-count">(1)</span></button>
           <button type="button" data-year="2025" aria-pressed="false"><span class="year-label">2025</span> <span class="year-count">(1)</span></button>
-          <button type="button" data-year="all" aria-pressed="false"><span class="year-label">All</span> <span class="year-count">(2)</span></button>
         </div>
         <div class="paper-list" id="award-list">
           <article class="paper-row" data-year="2026">
@@ -568,12 +605,16 @@
             </div>
             <div class="paper-content">
               <div class="paper-meta">
-                <span>01</span>
-                <strong>ATRS China Chapter Best Paper Award, 2026</strong>
+                <span class="paper-idx">01</span>
+                <strong class="award-meta-badge">ATRS China Chapter Best Paper Award, 2026</strong>
               </div>
-              <h3>Impacts of high-speed rail speed-up on China's aviation industry during 2026-2030: Based on weighted similarity algorithms and machine learning</h3>
+              <h3>Impacts of high-speed rail speed-up on China's aviation industry during 2026–2030: Based on weighted similarity algorithms and machine learning</h3>
               <p class="coauthors">Chunan Wang, Yuqing Hu, Xiaoqian Wang, Tianyi Bi, Yingying Yin, Weijun Liao, <strong>Qing Ji</strong><span class="author-role">Corresponding author</span></p>
               <p class="paper-description">Awarded at the 29th World Conference of the Air Transport Research Society, Beijing, July 2026.</p>
+              <div class="paper-links">
+                <a class="paper-action-link" href="#paper-01">View in Publications ↓</a>
+                <a class="paper-action-link" href="https://doi.org/10.1016/j.tre.2026.105306" target="_blank" rel="noreferrer">TRE Paper ↗</a>
+              </div>
             </div>
           </article>
 
@@ -583,10 +624,10 @@
             </div>
             <div class="paper-content">
               <div class="paper-meta">
-                <span>02</span>
-                <strong>Best Overall Paper Award, 2025</strong>
+                <span class="paper-idx">02</span>
+                <strong class="award-meta-badge">Best Overall Paper Award, 2025</strong>
               </div>
-              <h3>Unintended social loss due to Russia-Ukraine airspace closures: 1.2 million tons of CO2 and $14.74 billion social welfare loss annually for airline industry</h3>
+              <h3>Unintended social loss due to Russia–Ukraine airspace closures: 1.2 million tons of CO2 and $14.74 billion social welfare loss annually for airline industry</h3>
               <p class="coauthors">Chunan Wang, <strong>Qing Ji</strong>, Weijun Liao, Ying Cheng, Fangyu Cao, Nieyan Cheng, Huijuan Xiao, Shuai Yue, Changmin Jiang, Jingzheng Ren, Kun Wang, Ying Fan, Anming Zhang<span class="author-role">Co-first author (2/3)</span></p>
               <p class="paper-description">Sole recipient of the Best Overall Paper Award at the 28th World Conference of the Air Transport Research Society, Hong Kong, July 2025.</p>
             </div>
@@ -596,11 +637,14 @@
 
       <section class="teaching-section" id="teaching">
         <div class="major-heading">
-          <p>Courses</p>
-          <h2>Teaching</h2>
+          <div>
+            <p>Courses</p>
+            <h2>Teaching</h2>
+          </div>
+          <span class="section-meta">2024–2026</span>
         </div>
-        <div class="year-filter" role="group" aria-label="Filter courses by year" data-target="teaching-list">
-                    <button type="button" class="is-active" data-year="2026" aria-pressed="true"><span class="year-label">2026</span> <span class="year-count">(3)</span></button>
+        <div class="year-filter" role="group" aria-label="Filter courses by year" data-target="teaching-list" data-default="2026">
+          <button type="button" class="is-active" data-year="2026" aria-pressed="true"><span class="year-label">2026</span> <span class="year-count">(3)</span></button>
           <button type="button" data-year="2025" aria-pressed="false"><span class="year-label">2025</span> <span class="year-count">(3)</span></button>
           <button type="button" data-year="2024" aria-pressed="false"><span class="year-label">2024</span> <span class="year-count">(1)</span></button>
           <button type="button" data-year="all" aria-pressed="false"><span class="year-label">All</span> <span class="year-count">(7)</span></button>
@@ -608,128 +652,334 @@
         <div class="teaching-list" id="teaching-list">
           <article class="teaching-row" data-year="2026">
             <time>Spring 2026</time>
-            <div>
-              <h3>Empirical Industrial Organization</h3>
-              <p>China University of Petroleum (Beijing)</p>
-              <span>Graduate course</span>
+            <div class="teaching-row-body">
+              <div>
+                <h3>Empirical Industrial Organization</h3>
+                <p>China University of Petroleum (Beijing)</p>
+              </div>
+              <span class="course-level-pill course-level-pill--grad">Graduate</span>
             </div>
           </article>
           <article class="teaching-row" data-year="2026">
             <time>Spring 2026</time>
-            <div>
-              <h3>Macroeconomics</h3>
-              <p>China University of Petroleum (Beijing)</p>
-              <span>Undergraduate course</span>
+            <div class="teaching-row-body">
+              <div>
+                <h3>Macroeconomics</h3>
+                <p>China University of Petroleum (Beijing)</p>
+              </div>
+              <span class="course-level-pill">Undergraduate</span>
             </div>
           </article>
           <article class="teaching-row" data-year="2026">
             <time>Spring 2026</time>
-            <div>
-              <h3>AI and Energy Big Data Analytics</h3>
-              <p>China University of Petroleum (Beijing)</p>
-              <span>Undergraduate course</span>
+            <div class="teaching-row-body">
+              <div>
+                <h3>AI and Energy Big Data Analytics</h3>
+                <p>China University of Petroleum (Beijing)</p>
+              </div>
+              <span class="course-level-pill">Undergraduate</span>
             </div>
           </article>
           <article class="teaching-row" data-year="2025">
             <time>Spring 2025</time>
-            <div>
-              <h3>Empirical Industrial Organization</h3>
-              <p>China University of Petroleum (Beijing)</p>
-              <span>Graduate course</span>
+            <div class="teaching-row-body">
+              <div>
+                <h3>Empirical Industrial Organization</h3>
+                <p>China University of Petroleum (Beijing)</p>
+              </div>
+              <span class="course-level-pill course-level-pill--grad">Graduate</span>
             </div>
           </article>
           <article class="teaching-row" data-year="2025">
             <time>Spring 2025</time>
-            <div>
-              <h3>Macroeconomics</h3>
-              <p>China University of Petroleum (Beijing)</p>
-              <span>Undergraduate course</span>
+            <div class="teaching-row-body">
+              <div>
+                <h3>Macroeconomics</h3>
+                <p>China University of Petroleum (Beijing)</p>
+              </div>
+              <span class="course-level-pill">Undergraduate</span>
             </div>
           </article>
           <article class="teaching-row" data-year="2025">
             <time>Spring 2025</time>
-            <div>
-              <h3>Energy Big Data Analytics</h3>
-              <p>China University of Petroleum (Beijing)</p>
-              <span>Undergraduate course</span>
+            <div class="teaching-row-body">
+              <div>
+                <h3>Energy Big Data Analytics</h3>
+                <p>China University of Petroleum (Beijing)</p>
+              </div>
+              <span class="course-level-pill">Undergraduate</span>
             </div>
           </article>
           <article class="teaching-row" data-year="2024">
             <time>Spring 2024</time>
-            <div>
-              <h3>Energy Big Data Analytics</h3>
-              <p>China University of Petroleum (Beijing)</p>
-              <span>Undergraduate course</span>
+            <div class="teaching-row-body">
+              <div>
+                <h3>Energy Big Data Analytics</h3>
+                <p>China University of Petroleum (Beijing)</p>
+              </div>
+              <span class="course-level-pill">Undergraduate</span>
             </div>
           </article>
-</div>
+        </div>
       </section>
 
       <section class="collab-section" id="collaborations">
         <div class="major-heading">
-          <p>Network</p>
-          <h2>Collaborations</h2>
+          <div>
+            <p>Network</p>
+            <h2>Collaborations</h2>
+          </div>
+          <span class="section-meta">7 regions</span>
         </div>
-        <p class="collab-caption">Co-authors and collaborating institutions drawn from recent publications.</p>
-        <div class="collab-map">
-          <img src="collab/collaborations-map.svg" alt="World map showing collaboration locations in Beijing, Liaoning, Anhui, and Hong Kong in China, North Carolina in the United States, British Columbia in Canada, and Singapore"/>
+        <p class="collab-caption">Co-authors and collaborating locations drawn from recent publications. Hover or select any region below to highlight it on the map.</p>
+        <div class="collab-map-wrap">
+          <div class="collab-map" id="collabMapBox">
+            <img src="collab/collaborations-map.svg" alt="World map showing collaboration locations in Beijing, Liaoning, Anhui, and Hong Kong in China, North Carolina in the United States, British Columbia in Canada, and Singapore"/>
+          </div>
+          <div class="collab-detail-bar" id="collabDetailBar">
+            <strong>Beijing, China (Home base)</strong>
+            <span>China University of Petroleum (Beijing) &amp; Beihang University</span>
+          </div>
+        </div>
+        <div class="collab-chips" role="group" aria-label="Highlight collaboration region">
+          <button type="button" class="collab-chip collab-chip--home is-active" data-region="Beijing, China">Beijing, China</button>
+          <button type="button" class="collab-chip" data-region="Hong Kong, China">Hong Kong, China</button>
+          <button type="button" class="collab-chip" data-region="Liaoning, China">Liaoning, China</button>
+          <button type="button" class="collab-chip" data-region="Anhui, China">Anhui, China</button>
+          <button type="button" class="collab-chip" data-region="North Carolina, USA">North Carolina, USA</button>
+          <button type="button" class="collab-chip" data-region="British Columbia, Canada">British Columbia, Canada</button>
+          <button type="button" class="collab-chip" data-region="Singapore">Singapore</button>
         </div>
       </section>
 
       <section class="news-section" id="news">
         <div class="major-heading">
-          <p>Updates</p>
-          <h2>Recent News</h2>
+          <div>
+            <p>Updates</p>
+            <h2>Recent News</h2>
+          </div>
         </div>
         <div class="news-list">
           <article class="news-row">
+            <time>December 2026</time>
+            <div>
+              <span class="news-tag news-tag--pub">Publication</span>
+              <p>Two co-authored papers have been assigned to Volume 217 (2027) of <em>Transportation Research Part E</em>: one on <a href="#paper-01" style="text-decoration:underline;text-underline-offset:2px">high-speed rail speed-up and China's aviation industry</a> (corresponding author) and one on <a href="#paper-02" style="text-decoration:underline;text-underline-offset:2px">robotaxis and the ride-hailing market</a>.</p>
+            </div>
+          </article>
+          <article class="news-row">
             <time>August 2026</time>
             <div>
-              <span>Grant</span>
-              <p>My project on carbon cost pass through, emissions reduction, and social welfare impacts in the civil aviation industry under carbon market policy is funded by the National Natural Science Foundation of China under the Young Scientists Fund.</p>
+              <span class="news-tag news-tag--grant">Grant</span>
+              <p>My project on carbon cost pass through, emissions reduction, and social welfare impacts in the civil aviation industry under carbon market policy is funded by the National Natural Science Foundation of China under the Young Scientists Fund (No. 72603376).</p>
             </div>
           </article>
           <article class="news-row">
             <time>July 2026</time>
             <div>
-              <span>Award</span>
-              <p>Our paper on the impacts of high speed rail speed-up on China's aviation industry received the ATRS China Chapter Best Paper Award at the 29th World Conference of the Air Transport Research Society in Beijing.</p>
+              <span class="news-tag news-tag--award">Award</span>
+              <p>Our paper on the impacts of high-speed rail speed-up on China's aviation industry received the <strong>ATRS China Chapter Best Paper Award</strong> at the 29th World Conference of the Air Transport Research Society in Beijing.</p>
             </div>
           </article>
-          <!-- <article class="news-row">
+          <article class="news-row">
             <time>July 2025</time>
             <div>
-              <span>Award</span>
-              <p>Our paper on the unintended social loss due to Russia-Ukraine airspace closures received the sole Best Overall Paper Award at the 28th World Conference of the Air Transport Research Society in Hong Kong.</p>
+              <span class="news-tag news-tag--award">Award</span>
+              <p>Our paper on the unintended social loss due to Russia–Ukraine airspace closures received the sole <strong>Best Overall Paper Award</strong> at the 28th World Conference of the Air Transport Research Society in Hong Kong.</p>
             </div>
-          </article> -->
-</div>
+          </article>
+        </div>
       </section>
 
       <footer>
-        <span>© 2026 Qing Ji</span>
+        <div class="footer-left">
+          <span>© <span id="footerYear">2026</span> Qing Ji</span>
+          <span class="footer-sep">·</span>
+          <span>Last updated December 2026</span>
+        </div>
         <a href="#top">Back to top ↑</a>
       </footer>
     </article>
   </div>
 </main>
-<script type="text/javascript" src="//cdn.plu.mx/widget-popup.js"></script>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="text/javascript" src="https://cdn.plu.mx/widget-popup.js"></script>
 <script>
 (function () {
-  // 一套逻辑驱动 Grants、Publications、Awards、Teaching 四处筛选栏
-  var ROW = '.paper-row, .education-row, .teaching-row';
-  var CURRENT_YEAR = String(new Date().getFullYear());
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('is-visible');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('is-visible'); }, 2000);
+  }
 
+  function copyText(text, onDone) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(onDone).catch(fallback);
+    } else {
+      fallback();
+    }
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); onDone(); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+  }
+
+  // Dynamic footer year
+  var fy = document.getElementById('footerYear');
+  if (fy) fy.textContent = String(new Date().getFullYear());
+
+  // Copy email button
+  var copyEmailBtn = document.getElementById('copyEmailBtn');
+  if (copyEmailBtn) {
+    copyEmailBtn.addEventListener('click', function () {
+      var email = copyEmailBtn.dataset.email || 'jiqing@cup.edu.cn';
+      copyText(email, function () {
+        copyEmailBtn.classList.add('is-copied');
+        copyEmailBtn.querySelector('span').textContent = 'Copied';
+        showToast('Email copied: ' + email);
+        setTimeout(function () {
+          copyEmailBtn.classList.remove('is-copied');
+          copyEmailBtn.querySelector('span').textContent = 'Copy';
+        }, 1800);
+      });
+    });
+  }
+
+  // Publications dual filter (Focus + Year)
+  var pubList = document.getElementById('publication-list');
+  var pubStatus = document.getElementById('pubCountStatus');
+  var pubEmpty = document.getElementById('pubEmptyState');
+  if (pubList) {
+    var pubRows = Array.prototype.slice.call(pubList.querySelectorAll('.paper-row'));
+    var state = { view: 'all', year: 'all' };
+
+    // Dynamically rebuild year pills from rows so future additions stay in sync
+    var pubYearFilter = document.getElementById('pubYearFilter');
+    if (pubYearFilter) {
+      var yCounts = {}, yList = [];
+      pubRows.forEach(function (r) {
+        var y = r.dataset.year;
+        if (!y) return;
+        if (yCounts[y] === undefined) { yCounts[y] = 0; yList.push(y); }
+        yCounts[y] += 1;
+      });
+      yList.sort().reverse();
+      pubYearFilter.innerHTML =
+        '<span class="filter-line-label">Year</span>' +
+        ['all'].concat(yList).map(function (y) {
+          var n = y === 'all' ? pubRows.length : yCounts[y];
+          return '<button type="button" class="filter-pill' + (y === 'all' ? ' is-active' : '') +
+            '" data-year="' + y + '" aria-pressed="' + (y === 'all' ? 'true' : 'false') + '">' +
+            (y === 'all' ? 'All' : y) + ' <span class="year-count">(' + n + ')</span></button>';
+        }).join('');
+    }
+
+    function applyPubFilters() {
+      var visible = 0;
+      pubRows.forEach(function (row) {
+        var matchView =
+          state.view === 'all' ||
+          (state.view === 'lead' && row.dataset.lead === 'true') ||
+          row.dataset.topic === state.view;
+        var matchYear = state.year === 'all' || row.dataset.year === state.year;
+        var show = matchView && matchYear;
+        row.hidden = !show;
+        if (show) visible += 1;
+      });
+      if (pubStatus) pubStatus.textContent = 'Showing ' + visible + ' of ' + pubRows.length;
+      if (pubEmpty) pubEmpty.hidden = visible > 0;
+
+      Array.prototype.forEach.call(document.querySelectorAll('#pubViewFilter button'), function (b) {
+        var on = b.dataset.view === state.view;
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      Array.prototype.forEach.call(document.querySelectorAll('#pubYearFilter button'), function (b) {
+        var on = b.dataset.year === state.year;
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+
+    document.getElementById('pubViewFilter').addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (!b) return;
+      state.view = b.dataset.view;
+      applyPubFilters();
+    });
+
+    document.getElementById('pubYearFilter').addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (!b) return;
+      state.year = b.dataset.year;
+      applyPubFilters();
+    });
+
+    var resetBtn = document.getElementById('resetPubFilters');
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function () {
+        state.view = 'all';
+        state.year = 'all';
+        applyPubFilters();
+      });
+    }
+
+    // One-click BibTeX copy per paper
+    Array.prototype.forEach.call(pubList.querySelectorAll('.bibtex-btn'), function (btn) {
+      btn.addEventListener('click', function () {
+        var row = btn.closest('.paper-row');
+        if (!row) return;
+        var title = (row.querySelector('h3') || {}).textContent || '';
+        var lines = [
+          '@article{' + (row.dataset.bibKey || 'paper') + ',',
+          '  author  = {' + (row.dataset.bibAuthors || '') + '},',
+          '  title   = {' + title.trim() + '},',
+          '  journal = {' + (row.dataset.journal || '') + '},',
+          '  year    = {' + (row.dataset.year || '') + '},'
+        ];
+        if (row.dataset.volume) lines.push('  volume  = {' + row.dataset.volume + '},');
+        if (row.dataset.number) lines.push('  number  = {' + row.dataset.number + '},');
+        if (row.dataset.pages) lines.push('  pages   = {' + row.dataset.pages + '},');
+        if (row.dataset.doi) lines.push('  doi     = {' + row.dataset.doi + '},');
+        var last = lines.length - 1;
+        lines[last] = lines[last].replace(/,$/, '');
+        lines.push('}');
+        copyText(lines.join('\n'), function () {
+          btn.classList.add('is-copied');
+          btn.textContent = 'Copied!';
+          showToast('BibTeX citation copied');
+          setTimeout(function () {
+            btn.classList.remove('is-copied');
+            btn.textContent = 'BibTeX';
+          }, 1600);
+        });
+      });
+    });
+
+    applyPubFilters();
+  }
+
+  // Year filters for Grants, Awards, Teaching
+  var ROW = '.paper-row, .education-row, .teaching-row';
   Array.prototype.forEach.call(document.querySelectorAll('.year-filter'), function (filter) {
     var list = document.getElementById(filter.dataset.target);
     if (!list) return;
-
     var rows = Array.prototype.slice.call(list.querySelectorAll(ROW));
     if (!rows.length) return;
 
-    // 年份与计数都从实际条目算出，新增条目后按钮会自动增减，无需手改
-    var years = [];
-    var counts = {};
+    var years = [], counts = {};
     rows.forEach(function (r) {
       var y = r.dataset.year;
       if (!y) return;
@@ -742,14 +992,13 @@
       return '<span class="year-label">' + text + '</span> <span class="year-count">(' + n + ')</span>';
     }
 
-    filter.innerHTML = years.concat(['all']).map(function (y) {
+    filter.innerHTML = ['all'].concat(years).map(function (y) {
       var n = y === 'all' ? rows.length : counts[y];
       return '<button type="button" data-year="' + y + '" aria-pressed="false">' +
-             label(y === 'all' ? 'All' : y, n) + '</button>';
+        label(y === 'all' ? 'All' : y, n) + '</button>';
     }).join('');
 
     var buttons = Array.prototype.slice.call(filter.querySelectorAll('button'));
-
     function apply(year) {
       rows.forEach(function (row) {
         row.hidden = year !== 'all' && row.dataset.year !== year;
@@ -766,8 +1015,8 @@
       if (b) apply(b.dataset.year);
     });
 
-    // 默认选中当前年份，该年份无条目时退回最近的一年，避免开屏是空列表
-    apply(years.indexOf(CURRENT_YEAR) !== -1 ? CURRENT_YEAR : (years[0] || 'all'));
+    var pref = filter.dataset.default || 'all';
+    apply(pref === 'all' || years.indexOf(pref) !== -1 ? pref : 'all');
   });
 })();
 </script>
@@ -775,7 +1024,6 @@
 <script defer src="https://cn.vercount.one/js"></script>
 <script>
 (function () {
-  // 点赞：Abacus 免注册计数 API，一次性点赞 + 浏览器本地去重
   var API = 'https://abacus.jasoncameron.dev';
   var NS = 'jiqingxxm-github-io-home', KEY = 'likes', LS = 'qingji_liked';
   var btn = document.getElementById('likeBtn'), out = document.getElementById('likeCount');
@@ -807,9 +1055,45 @@
 </script>
 <script>
 (function () {
-  // Collaborations 地图：默认 <img> 引用外部 SVG（无脚本也能看）；
-  // 有脚本时抓取并内联为 <svg>，恢复文字可选中与矢量清晰度
+  // Interactive Collaborations map + synchronized chip legend
+  var DETAILS = {
+    'Beijing, China': { title: 'Beijing, China (Home base)', desc: 'China University of Petroleum (Beijing) & Beihang University' },
+    'Hong Kong, China': { title: 'Hong Kong, China', desc: 'Collaborating institutions & 28th ATRS World Conference (2025)' },
+    'Liaoning, China': { title: 'Liaoning, China', desc: 'Co-author collaborators from recent publications' },
+    'Anhui, China': { title: 'Anhui, China', desc: 'Co-author collaborators from recent publications' },
+    'North Carolina, USA': { title: 'North Carolina, USA', desc: 'North Carolina State University (Joint PhD Training & co-authorship)' },
+    'British Columbia, Canada': { title: 'British Columbia, Canada', desc: 'Co-author collaborators from recent publications' },
+    'Singapore': { title: 'Singapore', desc: 'Co-author collaborators from recent publications' }
+  };
+
   var img = document.querySelector('.collab-map img');
+  var detailBar = document.getElementById('collabDetailBar');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.collab-chip'));
+  var inlineSvg = null;
+
+  function setActive(region) {
+    if (!DETAILS[region]) return;
+    chips.forEach(function (c) {
+      c.classList.toggle('is-active', c.dataset.region === region);
+    });
+    if (detailBar) {
+      detailBar.innerHTML = '<strong>' + DETAILS[region].title + '</strong><span>' + DETAILS[region].desc + '</span>';
+    }
+    if (inlineSvg) {
+      inlineSvg.classList.add('has-focus');
+      Array.prototype.forEach.call(inlineSvg.querySelectorAll('.collab-map-marker'), function (m) {
+        var label = (m.querySelector('text') || {}).textContent || '';
+        m.classList.toggle('is-active', label.trim() === region);
+      });
+    }
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('mouseenter', function () { setActive(chip.dataset.region); });
+    chip.addEventListener('click', function () { setActive(chip.dataset.region); });
+    chip.addEventListener('focus', function () { setActive(chip.dataset.region); });
+  });
+
   if (!img || !window.fetch || !window.DOMParser) return;
   fetch(img.getAttribute('src')).then(function (r) {
     return r.ok ? r.text() : Promise.reject();
@@ -820,6 +1104,19 @@
     if (alt) svg.setAttribute('aria-label', alt);
     svg.setAttribute('role', 'img');
     img.replaceWith(svg);
+    inlineSvg = svg;
+
+    Array.prototype.forEach.call(svg.querySelectorAll('.collab-map-marker'), function (m) {
+      var label = ((m.querySelector('text') || {}).textContent || '').trim();
+      m.setAttribute('tabindex', '0');
+      m.addEventListener('mouseenter', function () { setActive(label); });
+      m.addEventListener('click', function () { setActive(label); });
+      m.addEventListener('focus', function () { setActive(label); });
+    });
+
+    svg.addEventListener('mouseleave', function () {
+      svg.classList.remove('has-focus');
+    });
   }).catch(function () {});
 })();
 </script>
